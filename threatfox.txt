@@ -1,4 +1,20 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 beyondtheglasshockey.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075356/
+127.0.0.1 beta.vitaminatrading.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075348/
+127.0.0.1 beabadoukulele.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075347/
+127.0.0.1 bassex.co.za #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075346/
+127.0.0.1 play-google.pro #payload_delivery https://threatfox.abuse.ch/ioc/2075345/
+127.0.0.1 green-brierry.top #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2075336/
+127.0.0.1 relay.green-brierry.top #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2075337/
+127.0.0.1 aurielediotte.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075334/
+127.0.0.1 wo-dzwdozw.rest #botnet_cc, win.hijackloader, DOILoader, GHOSTPULSE https://threatfox.abuse.ch/ioc/2075333/
+127.0.0.1 nm-lipsflowers.rest #botnet_cc, win.hijackloader, DOILoader, GHOSTPULSE https://threatfox.abuse.ch/ioc/2075328/
+127.0.0.1 yavrenqoltima.website #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2075329/
+127.0.0.1 xavqornelitra.website #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2075330/
+127.0.0.1 aumkar.in #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075327/
+127.0.0.1 assigruebtp.ci #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075326/
+127.0.0.1 o90cf63i.futureproofsa.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075325/
+127.0.0.1 futureproofsa.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075324/
 127.0.0.1 balicyber.id #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075320/
 127.0.0.1 backonys.lt #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075308/
 127.0.0.1 darklinkjk.cyou #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2075106/
@@ -30664,4 +30680,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30665
+# Number of entries: 30681
